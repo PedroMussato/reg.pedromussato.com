@@ -147,10 +147,10 @@ Renderer
 - [Jump to the tables section](#8-tables)
 - [Link to heading level 3](#heading-level-3)
 - [Relative link to this Markdown file](./markdown-support-test.md)
-- [Relative attachment link](./markdown-test-assets/test-audio.wav)
+- [Relative attachment link](markdown-test-assets/test-audio.wav)
 - [Relative folder link](./markdown-test-assets/)
-- [Download local audio using HTML](./markdown-test-assets/test-audio.wav "WAV attachment")
-- <a href="./markdown-test-assets/test-audio.wav" download>HTML download attribute</a>
+- [Download local audio using HTML](markdown-test-assets/test-audio.wav "WAV attachment")
+- <a href="markdown-test-assets/test-audio.wav" download>HTML download attribute</a>
 
 [example-ref]: https://example.com "Reference link title"
 [Shortcut reference]: https://example.com
@@ -209,12 +209,12 @@ The following original PNG should display four colored bands.
 
 ### Local audio link
 
-[Open test-audio.wav](./markdown-test-assets/test-audio.wav)
+[Open test-audio.wav](markdown-test-assets/test-audio.wav)
 
 ### HTML5 audio player
 
 <audio controls preload="metadata">
-  <source src="./markdown-test-assets/test-audio.wav" type="audio/wav">
+  <source src="markdown-test-assets/test-audio.wav" type="audio/wav">
   Your browser or Markdown renderer does not support embedded audio.
 </audio>
 
@@ -222,7 +222,7 @@ The WAV file contains a short original three-tone sequence and is included in th
 
 ### Attachment with query/fragment
 
-[Audio with media fragment](./markdown-test-assets/test-audio.wav#t=0,1)
+[Audio with media fragment](markdown-test-assets/test-audio.wav#t=0,1)
 
 ## 11. Code
 
